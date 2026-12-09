@@ -26,7 +26,7 @@ Sales Data Analyzer is a Python project that loads sales records from a CSV file
 ## Project Structure
 
 ```text
-proj9/
+Python-Sales-Data-Analyzer/
 ├── README.md
 ├── sales_data.csv
 └── sales_data_analyzer.py
